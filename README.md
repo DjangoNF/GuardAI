@@ -1,5 +1,5 @@
 # GuardAI
-Agente inteligente de cibersegurança e de anaálise de vulnerabilidade.
+Agente inteligente de cibersegurança e de análise de vulnerabilidade.
 
 📌 Sobre o Projeto
 O GhardaAI é um projeto desenvolvido com foco em automação e análise de vulnerabilidades em ambientes de cibersegurança. A solução foi construída utilizando o Harness Antigravity como base para a orquestração e execução do agente inteligente, combinado com os conhecimentos e conteúdos adquiridos através da plataforma DIO (Digital Innovation One).
